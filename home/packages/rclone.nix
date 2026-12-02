@@ -10,6 +10,7 @@
       Pictures/**
       Projects/**
       Videos/**
+      Tests/**
       .config/age/**
     '';
   };
