@@ -16,6 +16,7 @@
     atuin.enable = true;
     home-manager.enable = true;
     nh.enable = true;
+    opencode.enable = true;
     prismlauncher.enable = true;
     starship.enable = true;
   };

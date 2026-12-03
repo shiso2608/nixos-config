@@ -9,5 +9,9 @@
     loadModels = [
       "qwen3.5:9b-q4_K_M"
     ];
+
+    environmentVariables = {
+      OLLAMA_CONTEXT_LENGTH = "262144";
+    };
   };
 }
