@@ -50,17 +50,26 @@
       buffer_font_fallbacks = [
         "Noto Sans Mono CJK JP"
       ];
+      buffer_font_size = 17;
 
       ui_font_family = "JetBrainsMono Nerd Font";
       ui_font_fallbacks = [
         "Noto Sans Mono CJK JP"
       ];
+      ui_font_size = 18;
 
       terminal = {
         font_family = "JetBrainsMono Nerd Font";
         font_fallbacks = [
           "Noto Sans Mono CJK JP"
         ];
+        font_size = 17;
+      };
+
+      markdown_preview = {
+        font_family = null;
+        code_font_family = null;
+        font_size = null;
       };
     };
   };
