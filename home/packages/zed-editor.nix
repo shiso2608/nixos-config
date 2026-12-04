@@ -9,6 +9,23 @@
       "toml"
     ];
 
+    userKeymaps = [
+      {
+        context = "Editor && showing_completions";
+        bindings = {
+          tab = "editor::ContextMenuNext";
+          shift-tab = "editor::ContextMenuPrevious";
+        };
+      }
+      {
+        context = "Picker > Editor";
+        bindings = {
+          tab = "menu::SelectNext";
+          shift-tab = "menu::SelectPrevious";
+        };
+      }
+    ];
+
     userSettings = {
       restore_on_startup = "launchpad";
       helix_mode = true;
